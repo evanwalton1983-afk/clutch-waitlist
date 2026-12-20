@@ -1,6 +1,6 @@
-# Clutch Waitlist
+# Swipova Waitlist
 
-Landing page and email waitlist for **Clutch**, a credit-card optimizer that picks the best card in your wallet for every store, stacks portal and card-linked offers, and ranks recommendations by your return — never by affiliate payouts. No bank logins, ever.
+Landing page and email waitlist for **Swipova**, a credit-card optimizer that picks the best card in your wallet for every store, stacks portal and card-linked offers, and ranks recommendations by your return — never by affiliate payouts. No bank logins, ever.
 
 ## Stack
 
@@ -16,4 +16,4 @@ Form submissions appear in the Netlify dashboard under **Forms → waitlist**. E
 
 ## Status
 
-Clutch is in development. No launch date or pricing set yet. "Clutch" is a working name.
+Swipova is in development. No launch date or pricing set yet. Renamed from the working name Clutch on 2026-12-19 (another app owns that name in this category).
